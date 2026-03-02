@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday 💖</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display:flex;
+    justify-content:center;
+    padding:20px;
+    overflow-y:auto;
+    position: relative;
+}
+
+.card{
+    background: rgba(255,255,255,0.95);
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    max-width:600px;
+    width:90%;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+    animation: pop 1s ease;
+    position:relative;
+    z-index:2;
+}
+
+@keyframes pop{
+    0%{transform:scale(0);}
+    100%{transform:scale(1);}
+}
+
+h1{
+    color:#ff4d6d;
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+h2{
+    color:#444;
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+button{
+    background:#ff4d6d;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 10px 20px rgba(255,77,109,0.4);
+}
+
+button:hover{
+    transform:scale(1.1);
+    background:#ff2f59;
+}
+
+.hidden{
+    display:none;
+}
+
+.surprise{
+    margin-top:20px;
+    font-size:18px;
+    color:#ff4d6d;
+    animation: fadeIn 1s ease;
+    max-height: 400px;      
+    overflow-y: auto;       
+    padding: 10px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 15px;
+    text-align: left;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* Floating hearts */
+.heart{
+    position:absolute;
+    color:#ff4d6d;
+    font-size:40px;
+    animation: float 6s linear infinite;
+    opacity:0.8;
+    z-index:1;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(-50px) scale(1);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(110vh) scale(1.5);
+        opacity:0;
+    }
+}
+
+.balloons{
+    font-size:40px;
+    margin-bottom:15px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+}
+
+.teddy-container, .mail-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin-top:20px;
+}
+
+.teddy, .mail{
+    font-size:100px; 
+    animation: bounceTeddy 2s infinite;
+}
+
+@keyframes bounceTeddy{
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 480px){
+    h1{
+        font-size:26px;
+    }
+    h2{
+        font-size:16px;
+    }
+    button{
+        font-size:14px;
+        padding:10px 20px;
+    }
+    .teddy, .mail{
+        font-size:60px;
+    }
+    .balloons{
+        font-size:30px;
+    }
+    .surprise{
+        font-size:16px;
+        max-height: 300px;
+        padding:8px;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <br><br><br><br><br><br>
+    <div class="balloons">🎈🎂🎁</div>
+    <h1>Happy Birthday, <br>💕 Jeryll 💕</h1>
+    <br>
+    <h2>To the most beautiful girl..<br>Maikli lang ‘to, pero galing sa puso 🌸</h2>
+
+    <button onclick="showSurprise()">Click for a surprise 💖</button>
+
+    <div class="mail-container">
+        <div class="mail">✉️</div>
+    </div>
+
+    <div id="surprise" class="surprise hidden">
+        💝 Hi, muning 💝  
+        <br><br>
+        Maligayang birthday sayo ✨ 
+        <br>
+        Super thankful ako na naging kaibigan kita💗<br>
+        Grabe, another year na naman!
+        Sobrang thankful ako na ikaw ang isa sa mga kaibigan ko. Sa dami ng tao sa mundo, ang saya lang talaga na nakilala kita at naging close tayo.
+        Ang dami na nating memories together ng Oni, yung mga tawa, iyak, tampuhan at kahit yung mga moments na kahit hindi walang kwenta pero tawa lang tayo nang tawa tayo. Hindi ko yun makakalimutan.<br>
+        <br><br>
+        Alam mo, minsan naiisip ko I really admire how positive at supportive ka sa mga kaibigan mo. Kahit simple lang yung araw, minsan you always know how to make everyone feel comfortable at happy.<br>
+        Totoo yon! Kita ko reaksyon mo ngayon hahahaha Nakaka-inspire yung attitude minsan mo sa mga tao sa paligid mo.<br>
+        Minsan lang yun wag kang ano hahha. Basta, Sobrang refreshing at nakaka-relax ka kasama. More chismis pa sana at more matcha dates hihi <br><br>
+        Natatandaan ko pa nung una tayong naging friend, first year pa tayo non tignan mo naman ngayon, kupal na tayo parehas.<br>
+        Ang bilis ng panahon! Ang dami na nating experiences, adventures, at kahit yung mga small arguments na hindi mahalaga, naging bonding moments din natin.<br>
+        I can honestly say, sobrang thankful ako na kasama ka sa journey na ito bilang friend ko. Hala ang drama.<br><br>
+        Sana sa birthday mo, lahat ng good things sa buhay ay dumating sayo.<br>
+        Sana palagi kang masaya, maraming blessings, at puno ng laughter. Laughter ?!<br>
+        I hope na mas marami pang memories ang magagawa natin together kasama ang Oni, at mas marami pang tawa ang mararanasan natin.<br>
+        Konti nalang malapit na tayo magsuot ng toga. Kaya natin to! Gagraduate tayo 💗 Claim it! <br><br>
+        Lastly, Jeryll, thank you for being an awesome friend. Lagi lang akong nandito for you kung kailangan mo ng kakampi, kausap, or kahit kasama lang sa tawa-tawa.<br>
+        Lagi ko pinagdadasal na sana maging successful ka para matulungan mo parents mo in the future at mabili mo lahat ng gusto mo. Magastos ka pa naman hays Wag mo ko kalimutan pag mayaman ka na, padalhan mo ako ng Jergens haha!<br><br>
+        Happy birthday ulit, sis! Cheers to more adventures, more fun, at mas solid na friendship natin! love youuu 🎂✨<br>
+        sana maging kawork kita, para madali nalang para sakin kaladkarin ka papunta japan hehe goals ko yan sa buhay.<br>
+        Gisingin ka ng madaling araw at sabihin na may isang oras ka nalang para mag impake kasi lilipad tayo sis. Wala ka na magagawa may ticket ka na saken HAHA<br>
+        Imagine ko badtrip ka nun kasi wala ka pa make up AHAHA Sana yumaman na tayo sis. may 1k ka ba dyan? pautang nga. Pwede ba kiss nalang bayad ko? <br><br>
+        Galingan mo sa buhay palagi. Iyakin ka pa naman. AYY hindi pala iyakin yan. Kupal yan eh.<br>
+        Basta magsumbong ka lang sakin kahit kailan, kahit saan. Magpakailanman. Wish ko lang!<br>
+        Andito lang ako palagi. Text/ Call mo lang ako palagi. kahit anong oras pero tanghali ako nagigising eh. Bat ka nanggigising ng tulog? <br><br>
+        Ayun na nga, Ingat ka palagi. Love u so much! One call away palagi si ate maji para sayo. True yan sis. Cross my heart. mwa mwa! <br><br>
+        Nagmamahal na walang pera,<br>
+        Maji 💗
+    </div>
+
+    <div class="teddy-container">
+        <div class="teddy">🧸</div>
+    </div>
+</div>
+
+<script>
+function showSurprise(){
+    const surprise = document.getElementById("surprise");
+    surprise.classList.remove("hidden");
+    surprise.scrollIntoView({behavior: "smooth"});
+}
+
+// Continuous big heart rain
+function createContinuousHearts(){
+    setInterval(() => {
+        let heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (Math.random() * 30 + 30) + "px";
+        heart.style.animationDuration = (Math.random() * 5 + 5) + "s";
+        document.body.appendChild(heart);
+        setTimeout(()=>{ heart.remove(); }, 10000);
+    }, 150);
+}
+
+createContinuousHearts();
+</script>
+
+</body>
+</html>
